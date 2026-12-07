@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Decision record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "decisionId",
+    "timestamp",
+    "policy",
+    "input",
+    "stage",
+    "decision",
+    "band",
+    "reason"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "decisionId": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "policy": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "required": ["sha256", "length", "preview"],
+      "properties": {
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "length": { "type": "integer", "minimum": 0 },
+        "preview": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "stage": { "enum": ["rule", "model"] },
+    "decision": {
+      "enum": ["route", "review", "escalate", "reject_input", "unrouted", "model_error"]
+    },
+    "band": { "enum": ["auto", "review", "escalate"] },
+    "reason": { "type": "string", "minLength": 1 },
+    "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+    "choice": { "type": ["string", "null"] },
+    "model": {
+      "type": ["object", "null"],
+      "required": ["key", "requestedId"],
+      "properties": {
+        "key": { "type": "string" },
+        "requestedId": { "type": "string" },
+        "returnedModel": { "type": ["string", "null"] },
+        "provider": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "requestId": { "type": ["string", "null"] },
+    "latencyMs": { "type": ["number", "null"], "minimum": 0 },
+    "usage": { "type": ["object", "null"] },
+    "estimatedCostUsd": { "type": ["number", "null"], "minimum": 0 }
+  }
+}

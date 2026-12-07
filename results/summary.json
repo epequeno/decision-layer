@@ -1,0 +1,844 @@
+{
+  "run": {
+    "runId": "decision-layer-c706f449bc1c",
+    "startedAt": "2026-12-07T16:46:29Z",
+    "endpoint": "https://openrouter.ai/api/alpha/decisions",
+    "questionVersion": "1",
+    "dataset": "banking77_sample.jsonl",
+    "items": 200,
+    "models": [
+      {
+        "key": "jev-1.14",
+        "id": "typesafe/jev-1.14",
+        "name": "Jev 1.14"
+      },
+      {
+        "key": "gemini-decision-1",
+        "id": "google/gemini-decision-1",
+        "name": "Gemini Decision 1"
+      },
+      {
+        "key": "gpt-6-luna-decisions",
+        "id": "openai/gpt-6-luna-decisions",
+        "name": "GPT-6 Luna Decisions"
+      },
+      {
+        "key": "pplx-decider-v1.2",
+        "id": "perplexity/pplx-decider-v1.2",
+        "name": "Perplexity Decider 1.2"
+      }
+    ],
+    "concurrency": 4,
+    "finishedAt": "2026-12-07T16:47:27Z",
+    "elapsedSeconds": 57.9
+  },
+  "models": {
+    "jev-1.14": {
+      "n": 200,
+      "errors": 0,
+      "correct": 179,
+      "accuracy": 0.895,
+      "accuracyCI95": [
+        0.8448186177864638,
+        0.9302930375380627
+      ],
+      "answeredN": 185,
+      "answeredCorrect": 179,
+      "answeredAccuracy": 0.9675675675675676,
+      "answeredAccuracyCI95": [
+        0.9310586876955511,
+        0.9850530165052183
+      ],
+      "brierMulticlass": 0.15188100000000002,
+      "otherRate": 0.075,
+      "otherCount": 15,
+      "meanTopProbability": 0.9339,
+      "meanConfidence": 0.9275,
+      "coverage": {
+        "0.5": {
+          "coverage": 1.0,
+          "n": 200,
+          "accuracy": 0.895,
+          "escalated": 0
+        },
+        "0.7": {
+          "coverage": 0.915,
+          "n": 183,
+          "accuracy": 0.9453551912568307,
+          "escalated": 17
+        },
+        "0.8": {
+          "coverage": 0.865,
+          "n": 173,
+          "accuracy": 0.953757225433526,
+          "escalated": 27
+        },
+        "0.9": {
+          "coverage": 0.78,
+          "n": 156,
+          "accuracy": 0.9871794871794872,
+          "escalated": 44
+        },
+        "0.95": {
+          "coverage": 0.755,
+          "n": 151,
+          "accuracy": 0.9867549668874173,
+          "escalated": 49
+        }
+      },
+      "calibration": {
+        "ece": 0.04489999999999997,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.5,
+            "n": 0,
+            "meanP": 0.0,
+            "accuracy": 0.0
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 9,
+            "meanP": 0.5433333333333334,
+            "accuracy": 0.3333333333333333
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 8,
+            "meanP": 0.655,
+            "accuracy": 0.375
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 10,
+            "meanP": 0.74,
+            "accuracy": 0.8
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 17,
+            "meanP": 0.8488235294117646,
+            "accuracy": 0.6470588235294118
+          },
+          {
+            "low": 0.9,
+            "high": 1.0001,
+            "n": 156,
+            "meanP": 0.9924358974358974,
+            "accuracy": 0.9871794871794872
+          }
+        ]
+      },
+      "costUsd": 0.004662714,
+      "costPer1000Usd": 0.023313570000000002,
+      "latencyMs": {
+        "p50": 205.6,
+        "p95": 261.7,
+        "mean": 210.856
+      },
+      "usage": {
+        "inputTokens": 111017,
+        "outputTokens": 25141
+      },
+      "returnedModels": [
+        "typesafe/jev-1.14-20261014"
+      ],
+      "perIntent": {
+        "card_arrival": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "card_not_working": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "declined_card_payment": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "request_refund": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "transfer_not_received_by_recipient": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "top_up_failed": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "wrong_amount_of_cash_received": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "beneficiary_not_allowed": {
+          "n": 20,
+          "accuracy": 0.35
+        },
+        "change_pin": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "verify_my_identity": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "other": {
+          "n": 0,
+          "accuracy": 0.0
+        }
+      },
+      "name": "Jev 1.14"
+    },
+    "gemini-decision-1": {
+      "n": 200,
+      "errors": 0,
+      "correct": 181,
+      "accuracy": 0.905,
+      "accuracyCI95": [
+        0.8563973488560237,
+        0.9383373863501365
+      ],
+      "answeredN": 185,
+      "answeredCorrect": 181,
+      "answeredAccuracy": 0.9783783783783784,
+      "answeredAccuracyCI95": [
+        0.9457329287732178,
+        0.9915605489350837
+      ],
+      "brierMulticlass": 0.1482481143558766,
+      "otherRate": 0.075,
+      "otherCount": 15,
+      "meanTopProbability": 0.8923250698659735,
+      "meanConfidence": 0.8923250698659735,
+      "coverage": {
+        "0.5": {
+          "coverage": 0.99,
+          "n": 198,
+          "accuracy": 0.9090909090909091,
+          "escalated": 2
+        },
+        "0.7": {
+          "coverage": 0.86,
+          "n": 172,
+          "accuracy": 0.9534883720930233,
+          "escalated": 28
+        },
+        "0.8": {
+          "coverage": 0.785,
+          "n": 157,
+          "accuracy": 0.9681528662420382,
+          "escalated": 43
+        },
+        "0.9": {
+          "coverage": 0.69,
+          "n": 138,
+          "accuracy": 0.9855072463768116,
+          "escalated": 62
+        },
+        "0.95": {
+          "coverage": 0.57,
+          "n": 114,
+          "accuracy": 1.0,
+          "escalated": 86
+        }
+      },
+      "calibration": {
+        "ece": 0.015464146899173924,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.5,
+            "n": 2,
+            "meanP": 0.4429587408490445,
+            "accuracy": 0.5
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 16,
+            "meanP": 0.5505906561303296,
+            "accuracy": 0.5625
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 10,
+            "meanP": 0.6470844274535518,
+            "accuracy": 0.7
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 15,
+            "meanP": 0.7558001008887654,
+            "accuracy": 0.8
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 19,
+            "meanP": 0.8567853513955127,
+            "accuracy": 0.8421052631578947
+          },
+          {
+            "low": 0.9,
+            "high": 1.0001,
+            "n": 138,
+            "meanP": 0.9759628878915189,
+            "accuracy": 0.9855072463768116
+          }
+        ]
+      },
+      "costUsd": 0.0059297,
+      "costPer1000Usd": 0.0296485,
+      "latencyMs": {
+        "p50": 265.6,
+        "p95": 370.6,
+        "mean": 279.4665
+      },
+      "usage": {
+        "inputTokens": 59297,
+        "outputTokens": 0
+      },
+      "returnedModels": [
+        "google/gemini-decision-1-20261111"
+      ],
+      "perIntent": {
+        "card_arrival": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "card_not_working": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "declined_card_payment": {
+          "n": 20,
+          "accuracy": 0.85
+        },
+        "request_refund": {
+          "n": 20,
+          "accuracy": 0.95
+        },
+        "transfer_not_received_by_recipient": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "top_up_failed": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "wrong_amount_of_cash_received": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "beneficiary_not_allowed": {
+          "n": 20,
+          "accuracy": 0.45
+        },
+        "change_pin": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "verify_my_identity": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "other": {
+          "n": 0,
+          "accuracy": 0.0
+        }
+      },
+      "name": "Gemini Decision 1"
+    },
+    "gpt-6-luna-decisions": {
+      "n": 200,
+      "errors": 0,
+      "correct": 161,
+      "accuracy": 0.805,
+      "accuracyCI95": [
+        0.744558352034882,
+        0.8539455843549424
+      ],
+      "answeredN": 168,
+      "answeredCorrect": 161,
+      "answeredAccuracy": 0.9583333333333334,
+      "answeredAccuracyCI95": [
+        0.9165014427690261,
+        0.9796727083096417
+      ],
+      "brierMulticlass": 0.28664,
+      "otherRate": 0.16,
+      "otherCount": 32,
+      "meanTopProbability": 0.89405,
+      "meanConfidence": 0.8841500000000001,
+      "coverage": {
+        "0.5": {
+          "coverage": 0.995,
+          "n": 199,
+          "accuracy": 0.8090452261306532,
+          "escalated": 1
+        },
+        "0.7": {
+          "coverage": 0.88,
+          "n": 176,
+          "accuracy": 0.8579545454545454,
+          "escalated": 24
+        },
+        "0.8": {
+          "coverage": 0.815,
+          "n": 163,
+          "accuracy": 0.8711656441717791,
+          "escalated": 37
+        },
+        "0.9": {
+          "coverage": 0.66,
+          "n": 132,
+          "accuracy": 0.946969696969697,
+          "escalated": 68
+        },
+        "0.95": {
+          "coverage": 0.525,
+          "n": 105,
+          "accuracy": 0.9904761904761905,
+          "escalated": 95
+        }
+      },
+      "calibration": {
+        "ece": 0.08904999999999995,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.5,
+            "n": 1,
+            "meanP": 0.47,
+            "accuracy": 0.0
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 12,
+            "meanP": 0.54,
+            "accuracy": 0.3333333333333333
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 11,
+            "meanP": 0.6509090909090909,
+            "accuracy": 0.5454545454545454
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 13,
+            "meanP": 0.7453846153846153,
+            "accuracy": 0.6923076923076923
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 31,
+            "meanP": 0.8548387096774194,
+            "accuracy": 0.5483870967741935
+          },
+          {
+            "low": 0.9,
+            "high": 1.0001,
+            "n": 132,
+            "meanP": 0.973560606060606,
+            "accuracy": 0.946969696969697
+          }
+        ]
+      },
+      "costUsd": 0.0058126,
+      "costPer1000Usd": 0.029063000000000002,
+      "latencyMs": {
+        "p50": 366.7,
+        "p95": 516.6,
+        "mean": 379.5815
+      },
+      "usage": {
+        "inputTokens": 58126,
+        "outputTokens": 0
+      },
+      "returnedModels": [
+        "openai/gpt-6-luna-decisions-20261006"
+      ],
+      "perIntent": {
+        "card_arrival": {
+          "n": 20,
+          "accuracy": 0.95
+        },
+        "card_not_working": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "declined_card_payment": {
+          "n": 20,
+          "accuracy": 0.75
+        },
+        "request_refund": {
+          "n": 20,
+          "accuracy": 0.8
+        },
+        "transfer_not_received_by_recipient": {
+          "n": 20,
+          "accuracy": 0.7
+        },
+        "top_up_failed": {
+          "n": 20,
+          "accuracy": 0.85
+        },
+        "wrong_amount_of_cash_received": {
+          "n": 20,
+          "accuracy": 0.9
+        },
+        "beneficiary_not_allowed": {
+          "n": 20,
+          "accuracy": 0.15
+        },
+        "change_pin": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "verify_my_identity": {
+          "n": 20,
+          "accuracy": 0.95
+        },
+        "other": {
+          "n": 0,
+          "accuracy": 0.0
+        }
+      },
+      "name": "GPT-6 Luna Decisions"
+    },
+    "pplx-decider-v1.2": {
+      "n": 200,
+      "errors": 0,
+      "correct": 192,
+      "accuracy": 0.96,
+      "accuracyCI95": [
+        0.9230670617058012,
+        0.9795946128493436
+      ],
+      "answeredN": 197,
+      "answeredCorrect": 192,
+      "answeredAccuracy": 0.9746192893401016,
+      "answeredAccuracyCI95": [
+        0.9419706080748756,
+        0.9891113988400265
+      ],
+      "brierMulticlass": 0.06448707183343556,
+      "otherRate": 0.015,
+      "otherCount": 3,
+      "meanTopProbability": 0.9412052557505577,
+      "meanConfidence": 0.9353257813256134,
+      "coverage": {
+        "0.5": {
+          "coverage": 0.995,
+          "n": 199,
+          "accuracy": 0.964824120603015,
+          "escalated": 1
+        },
+        "0.7": {
+          "coverage": 0.95,
+          "n": 190,
+          "accuracy": 0.9789473684210527,
+          "escalated": 10
+        },
+        "0.8": {
+          "coverage": 0.9,
+          "n": 180,
+          "accuracy": 0.9888888888888889,
+          "escalated": 20
+        },
+        "0.9": {
+          "coverage": 0.835,
+          "n": 167,
+          "accuracy": 0.9940119760479041,
+          "escalated": 33
+        },
+        "0.95": {
+          "coverage": 0.755,
+          "n": 151,
+          "accuracy": 1.0,
+          "escalated": 49
+        }
+      },
+      "calibration": {
+        "ece": 0.02762103607932574,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.5,
+            "n": 1,
+            "meanP": 0.23367392362134182,
+            "accuracy": 0.0
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "n": 3,
+            "meanP": 0.5496517531223328,
+            "accuracy": 0.3333333333333333
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "n": 6,
+            "meanP": 0.6473144014646587,
+            "accuracy": 0.8333333333333334
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "n": 10,
+            "meanP": 0.7467427392147069,
+            "accuracy": 0.8
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 13,
+            "meanP": 0.8559922115263523,
+            "accuracy": 0.9230769230769231
+          },
+          {
+            "low": 0.9,
+            "high": 1.0001,
+            "n": 167,
+            "meanP": 0.9813126312356023,
+            "accuracy": 0.9940119760479041
+          }
+        ]
+      },
+      "costUsd": 0.0010883,
+      "costPer1000Usd": 0.005441499999999999,
+      "latencyMs": {
+        "p50": 270.4,
+        "p95": 324.4,
+        "mean": 285.272
+      },
+      "usage": {
+        "inputTokens": 54415,
+        "outputTokens": 200
+      },
+      "returnedModels": [
+        "perplexity/pplx-decider-v1.2-20261016"
+      ],
+      "perIntent": {
+        "card_arrival": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "card_not_working": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "declined_card_payment": {
+          "n": 20,
+          "accuracy": 0.85
+        },
+        "request_refund": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "transfer_not_received_by_recipient": {
+          "n": 20,
+          "accuracy": 0.95
+        },
+        "top_up_failed": {
+          "n": 20,
+          "accuracy": 0.95
+        },
+        "wrong_amount_of_cash_received": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "beneficiary_not_allowed": {
+          "n": 20,
+          "accuracy": 0.85
+        },
+        "change_pin": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "verify_my_identity": {
+          "n": 20,
+          "accuracy": 1.0
+        },
+        "other": {
+          "n": 0,
+          "accuracy": 0.0
+        }
+      },
+      "name": "Perplexity Decider 1.2"
+    }
+  },
+  "disagreements": {
+    "pairs": {
+      "jev-1.14 vs gemini-decision-1": {
+        "shared": 200,
+        "disagreements": 11,
+        "rate": 0.055,
+        "leftCorrectOnDisagreements": 3,
+        "rightCorrectOnDisagreements": 5
+      },
+      "jev-1.14 vs gpt-6-luna-decisions": {
+        "shared": 200,
+        "disagreements": 21,
+        "rate": 0.105,
+        "leftCorrectOnDisagreements": 18,
+        "rightCorrectOnDisagreements": 0
+      },
+      "jev-1.14 vs pplx-decider-v1.2": {
+        "shared": 200,
+        "disagreements": 19,
+        "rate": 0.095,
+        "leftCorrectOnDisagreements": 2,
+        "rightCorrectOnDisagreements": 15
+      },
+      "gemini-decision-1 vs gpt-6-luna-decisions": {
+        "shared": 200,
+        "disagreements": 20,
+        "rate": 0.1,
+        "leftCorrectOnDisagreements": 20,
+        "rightCorrectOnDisagreements": 0
+      },
+      "gemini-decision-1 vs pplx-decider-v1.2": {
+        "shared": 200,
+        "disagreements": 12,
+        "rate": 0.06,
+        "leftCorrectOnDisagreements": 0,
+        "rightCorrectOnDisagreements": 11
+      },
+      "gpt-6-luna-decisions vs pplx-decider-v1.2": {
+        "shared": 200,
+        "disagreements": 32,
+        "rate": 0.16,
+        "leftCorrectOnDisagreements": 0,
+        "rightCorrectOnDisagreements": 31
+      }
+    },
+    "examples": [
+      {
+        "itemId": "banking77-test-013",
+        "text": "I am having problems transferring to a beneficiary.",
+        "label": "beneficiary_not_allowed",
+        "choices": {
+          "jev-1.14": "beneficiary_not_allowed",
+          "gemini-decision-1": "beneficiary_not_allowed",
+          "pplx-decider-v1.2": "beneficiary_not_allowed",
+          "gpt-6-luna-decisions": "other"
+        }
+      },
+      {
+        "itemId": "banking77-test-016",
+        "text": "I had a transfer blocked",
+        "label": "beneficiary_not_allowed",
+        "choices": {
+          "jev-1.14": "other",
+          "gemini-decision-1": "other",
+          "pplx-decider-v1.2": "beneficiary_not_allowed",
+          "gpt-6-luna-decisions": "other"
+        }
+      },
+      {
+        "itemId": "banking77-test-020",
+        "text": "Where is the transfer I started?",
+        "label": "transfer_not_received_by_recipient",
+        "choices": {
+          "jev-1.14": "other",
+          "gemini-decision-1": "transfer_not_received_by_recipient",
+          "pplx-decider-v1.2": "transfer_not_received_by_recipient",
+          "gpt-6-luna-decisions": "other"
+        }
+      },
+      {
+        "itemId": "banking77-test-027",
+        "text": "What are the rules for transferring to a beneficiary?",
+        "label": "beneficiary_not_allowed",
+        "choices": {
+          "jev-1.14": "other",
+          "gemini-decision-1": "beneficiary_not_allowed",
+          "gpt-6-luna-decisions": "other",
+          "pplx-decider-v1.2": "beneficiary_not_allowed"
+        }
+      },
+      {
+        "itemId": "banking77-test-034",
+        "text": "How do I do a successful transfer to an account?",
+        "label": "beneficiary_not_allowed",
+        "choices": {
+          "jev-1.14": "other",
+          "gemini-decision-1": "other",
+          "pplx-decider-v1.2": "beneficiary_not_allowed",
+          "gpt-6-luna-decisions": "other"
+        }
+      },
+      {
+        "itemId": "banking77-test-043",
+        "text": "I couldn't do a transfer to an account",
+        "label": "beneficiary_not_allowed",
+        "choices": {
+          "jev-1.14": "other",
+          "gemini-decision-1": "other",
+          "pplx-decider-v1.2": "beneficiary_not_allowed",
+          "gpt-6-luna-decisions": "other"
+        }
+      },
+      {
+        "itemId": "banking77-test-050",
+        "text": "I really need money from my card today, but my card is getting declined. Please help!!",
+        "label": "top_up_failed",
+        "choices": {
+          "jev-1.14": "declined_card_payment",
+          "gemini-decision-1": "card_not_working",
+          "pplx-decider-v1.2": "card_not_working",
+          "gpt-6-luna-decisions": "card_not_working"
+        }
+      },
+      {
+        "itemId": "banking77-test-056",
+        "text": "Where is the money that I asked for? I asked for more than I got!",
+        "label": "wrong_amount_of_cash_received",
+        "choices": {
+          "jev-1.14": "wrong_amount_of_cash_received",
+          "gemini-decision-1": "wrong_amount_of_cash_received",
+          "gpt-6-luna-decisions": "other",
+          "pplx-decider-v1.2": "wrong_amount_of_cash_received"
+        }
+      },
+      {
+        "itemId": "banking77-test-072",
+        "text": "Why did I get less money than I asked for?",
+        "label": "wrong_amount_of_cash_received",
+        "choices": {
+          "jev-1.14": "wrong_amount_of_cash_received",
+          "pplx-decider-v1.2": "wrong_amount_of_cash_received",
+          "gemini-decision-1": "wrong_amount_of_cash_received",
+          "gpt-6-luna-decisions": "other"
+        }
+      },
+      {
+        "itemId": "banking77-test-074",
+        "text": "I am still awaiting the completion of the transaction.",
+        "label": "transfer_not_received_by_recipient",
+        "choices": {
+          "jev-1.14": "transfer_not_received_by_recipient",
+          "pplx-decider-v1.2": "transfer_not_received_by_recipient",
+          "gemini-decision-1": "other",
+          "gpt-6-luna-decisions": "other"
+        }
+      }
+    ],
+    "disagreeingItems": 35
+  }
+}

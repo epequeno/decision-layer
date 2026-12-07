@@ -1,0 +1,33 @@
+{
+  "runId": "decision-layer-c706f449bc1c",
+  "startedAt": "2026-12-07T16:46:29Z",
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "questionVersion": "1",
+  "dataset": "banking77_sample.jsonl",
+  "items": 200,
+  "models": [
+    {
+      "key": "jev-1.14",
+      "id": "typesafe/jev-1.14",
+      "name": "Jev 1.14"
+    },
+    {
+      "key": "gemini-decision-1",
+      "id": "google/gemini-decision-1",
+      "name": "Gemini Decision 1"
+    },
+    {
+      "key": "gpt-6-luna-decisions",
+      "id": "openai/gpt-6-luna-decisions",
+      "name": "GPT-6 Luna Decisions"
+    },
+    {
+      "key": "pplx-decider-v1.2",
+      "id": "perplexity/pplx-decider-v1.2",
+      "name": "Perplexity Decider 1.2"
+    }
+  ],
+  "concurrency": 4,
+  "finishedAt": "2026-12-07T16:47:27Z",
+  "elapsedSeconds": 57.9
+}

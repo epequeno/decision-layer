@@ -1,0 +1,200 @@
+{"id": "banking77-test-001", "text": "How to change the PIN on my card?", "label": "change_pin"}
+{"id": "banking77-test-002", "text": "Is there a way to know when my card will arrive?", "label": "card_arrival"}
+{"id": "banking77-test-003", "text": "I'm not sure why my top up request was denied", "label": "top_up_failed"}
+{"id": "banking77-test-004", "text": "The ATM didn't give me the the withdraw amount requested.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-005", "text": "Hello, I am facing the issue with my new card as payments are declining again and again. Please help me in this issue.", "label": "declined_card_payment"}
+{"id": "banking77-test-006", "text": "The wrong amount of cash came out of the ATM today when I went to withdraw. When I looked at the app, it was showing it was much more.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-007", "text": "How do I track my card?", "label": "card_arrival"}
+{"id": "banking77-test-008", "text": "I think my card is broken", "label": "card_not_working"}
+{"id": "banking77-test-009", "text": "What all am I required to show for the identity check?", "label": "verify_my_identity"}
+{"id": "banking77-test-010", "text": "I topped up but the app did not accept it.", "label": "top_up_failed"}
+{"id": "banking77-test-011", "text": "I am travelling for two more weeks but really need to change my PIN asap. What do I do?", "label": "change_pin"}
+{"id": "banking77-test-012", "text": "Where do I change my PIN?", "label": "change_pin"}
+{"id": "banking77-test-013", "text": "I am having problems transferring to a beneficiary.", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-014", "text": "do the details of my profile have to match my documents", "label": "verify_my_identity"}
+{"id": "banking77-test-015", "text": "Do cash machines let me change my pin?", "label": "change_pin"}
+{"id": "banking77-test-016", "text": "I had a transfer blocked", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-017", "text": "My card stopped working", "label": "card_not_working"}
+{"id": "banking77-test-018", "text": "My top up failed.", "label": "top_up_failed"}
+{"id": "banking77-test-019", "text": "I've tried my card a bunch of times and it never worked.", "label": "card_not_working"}
+{"id": "banking77-test-020", "text": "Where is the transfer I started?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-021", "text": "Where is my new card? I have been waiting a week!", "label": "card_arrival"}
+{"id": "banking77-test-022", "text": "I tried to get $100 but I just got $20", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-023", "text": "How do I get refunded?", "label": "request_refund"}
+{"id": "banking77-test-024", "text": "Can I verify my identity online?", "label": "verify_my_identity"}
+{"id": "banking77-test-025", "text": "How do I apply for a refund?", "label": "request_refund"}
+{"id": "banking77-test-026", "text": "How long should my new card take to arrive?", "label": "card_arrival"}
+{"id": "banking77-test-027", "text": "What are the rules for transferring to a beneficiary?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-028", "text": "Is there any documentation needed for the identity check?", "label": "verify_my_identity"}
+{"id": "banking77-test-029", "text": "I want a refund for my purchase", "label": "request_refund"}
+{"id": "banking77-test-030", "text": "I sent some money and the receiver can't access it.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-031", "text": "Why are you declining my payment? Everything was fine.", "label": "declined_card_payment"}
+{"id": "banking77-test-032", "text": "I did not get as much cash as I requested at the ATM.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-033", "text": "I don't think my top up is working correctly", "label": "top_up_failed"}
+{"id": "banking77-test-034", "text": "How do I do a successful transfer to an account?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-035", "text": "I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?", "label": "declined_card_payment"}
+{"id": "banking77-test-036", "text": "How do I know why my card isn't working?", "label": "card_not_working"}
+{"id": "banking77-test-037", "text": "How can I process a refund for something I purchased?", "label": "request_refund"}
+{"id": "banking77-test-038", "text": "I don't know if this is an issue with the ATM or my account, but I just tried withdrawing 30 pounds from the ATM I'm at now and it only gave me 10. Is this a glitch or what exactly is going on?", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-039", "text": "My card broke.", "label": "card_not_working"}
+{"id": "banking77-test-040", "text": "I want to buy cryptocurrency, but your app doesn't let me. Why?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-041", "text": "I still don't have my card after 2 weeks.  What should I do?", "label": "card_arrival"}
+{"id": "banking77-test-042", "text": "I am in Austria right now. I need to change my PIN ASAP, so can I still do this from here?", "label": "change_pin"}
+{"id": "banking77-test-043", "text": "I couldn't do a transfer to an account", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-044", "text": "Where do I verify my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-045", "text": "why isnt top up working", "label": "top_up_failed"}
+{"id": "banking77-test-046", "text": "Hey I want to buy some crypto but the app doesn't allow me to! What's the issue, I really want to exchange this", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-047", "text": "How do I know if my top up was unsuccessful?", "label": "top_up_failed"}
+{"id": "banking77-test-048", "text": "What's the process for ID verification?", "label": "verify_my_identity"}
+{"id": "banking77-test-049", "text": "How do I change my PIN?", "label": "change_pin"}
+{"id": "banking77-test-050", "text": "I really need money from my card today, but my card is getting declined. Please help!!", "label": "top_up_failed"}
+{"id": "banking77-test-051", "text": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?", "label": "declined_card_payment"}
+{"id": "banking77-test-052", "text": "I have a cryptocurrency exchange that won't go through. Please help me process it.", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-053", "text": "I ordered my card 2 weeks ago and it still isn't here? What do I do?", "label": "card_arrival"}
+{"id": "banking77-test-054", "text": "The day before yesterday, I performed a transfer which was within this country. It still hasn't gone through. Can you check on that? The account number is definitely correct, as I've checked and double checked.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-055", "text": "What reason did my top-up fail for?", "label": "top_up_failed"}
+{"id": "banking77-test-056", "text": "Where is the money that I asked for? I asked for more than I got!", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-057", "text": "I tried to take out cash but the amount isn't right, so what do I do?", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-058", "text": "What is the tracking number for my card that was mailed?", "label": "card_arrival"}
+{"id": "banking77-test-059", "text": "What will I need for identity verification?", "label": "verify_my_identity"}
+{"id": "banking77-test-060", "text": "My card payment did not work.", "label": "declined_card_payment"}
+{"id": "banking77-test-061", "text": "Hello! I recently made a purchase and I'm needing to cancel my order and process a refund as soon as possible.", "label": "request_refund"}
+{"id": "banking77-test-062", "text": "I need to know why my credit card was declined for top up? What is the deal here and why did it not go through?", "label": "top_up_failed"}
+{"id": "banking77-test-063", "text": "I want a refund because my package has been taking too long to arrive. How do I go about doing that?", "label": "request_refund"}
+{"id": "banking77-test-064", "text": "How can I get my physical card to work?", "label": "card_not_working"}
+{"id": "banking77-test-065", "text": "My card has not arrived yet, where is it?", "label": "card_arrival"}
+{"id": "banking77-test-066", "text": "I'm starting to think my card is lost because it still hasn't arrived, can you help?", "label": "card_arrival"}
+{"id": "banking77-test-067", "text": "still waiting on my new card", "label": "card_arrival"}
+{"id": "banking77-test-068", "text": "Help me.  My card doesn't work.", "label": "card_not_working"}
+{"id": "banking77-test-069", "text": "I tried using my card today and it's not working, can you help me?", "label": "card_not_working"}
+{"id": "banking77-test-070", "text": "What's the deal? My card was just denied for top up. Why is it not going through?", "label": "top_up_failed"}
+{"id": "banking77-test-071", "text": "My card isn't working", "label": "card_not_working"}
+{"id": "banking77-test-072", "text": "Why did I get less money than I asked for?", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-073", "text": "I didn't receive the right amount of cash back", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-074", "text": "I am still awaiting the completion of the transaction.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-075", "text": "My top up didn't work.", "label": "top_up_failed"}
+{"id": "banking77-test-076", "text": "When getting my ID checked, what are the steps involved?", "label": "verify_my_identity"}
+{"id": "banking77-test-077", "text": "Why isn't my card working?", "label": "card_not_working"}
+{"id": "banking77-test-078", "text": "What can I do to verify my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-079", "text": "I didn't get as much cash as I asked for from the ATM, why?", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-080", "text": "Why can't I transfer to a beneficiary?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-081", "text": "transaction failed?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-082", "text": "How might  I change my PIN?", "label": "change_pin"}
+{"id": "banking77-test-083", "text": "Why is my debit card being declined when I have money?", "label": "declined_card_payment"}
+{"id": "banking77-test-084", "text": "can you check why I wasn't able to top up?", "label": "top_up_failed"}
+{"id": "banking77-test-085", "text": "I transferred some money but the recipient is having trouble withdrawing.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-086", "text": "How do I cancel a previous purchase", "label": "request_refund"}
+{"id": "banking77-test-087", "text": "Get an item refund", "label": "request_refund"}
+{"id": "banking77-test-088", "text": "Hi. I just withdrew cash from an ATM and received the wrong amount. However, my app shows the correct amount I withdrew. How do I get the rest of the cash?", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-089", "text": "What do I do for the identity check?", "label": "verify_my_identity"}
+{"id": "banking77-test-090", "text": "Need help with my card. It's not working.", "label": "card_not_working"}
+{"id": "banking77-test-091", "text": "The transfer I did hasn't arrived", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-092", "text": "I went to withdraw some cash earlier today, but seems the ATM gave me the wrong amount of cash! The amount showing up in the app is a lot more", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-093", "text": "I desperately need to change my PIN, but I'm overseas on vacation right now. How can I do this?", "label": "change_pin"}
+{"id": "banking77-test-094", "text": "I have not received the amount of cash i was supposed to.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-095", "text": "So, I tried topping up my card for the today. Unfortunately, it failed. A couple of days back I used it and it works fine. Can you double check and tell me what's going on?", "label": "top_up_failed"}
+{"id": "banking77-test-096", "text": "I don't want the item, I bought it on accident, can I get a refund?", "label": "request_refund"}
+{"id": "banking77-test-097", "text": "May I receive a different card pin", "label": "change_pin"}
+{"id": "banking77-test-098", "text": "Can a card stop working?", "label": "card_not_working"}
+{"id": "banking77-test-099", "text": "How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-100", "text": "How long does it take for a transfer to get to a recipient?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-101", "text": "Why did I only get $20 when I tried to get $100", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-102", "text": "I didn't get the right amount at the ATM.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-103", "text": "What steps do I take to verify my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-104", "text": "My card suddenly quit working.", "label": "card_not_working"}
+{"id": "banking77-test-105", "text": "I ordered a card and I still haven't received it. It's been two weeks. What can I do?", "label": "card_arrival"}
+{"id": "banking77-test-106", "text": "I bought this item and was charged the wrong amount can I get a refund?", "label": "request_refund"}
+{"id": "banking77-test-107", "text": "Is my card broken?", "label": "card_not_working"}
+{"id": "banking77-test-108", "text": "I couldn't make a transfer to a beneficiary!", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-109", "text": "I need a new Pin how do I go about that?", "label": "change_pin"}
+{"id": "banking77-test-110", "text": "How can I verify my indentity?", "label": "verify_my_identity"}
+{"id": "banking77-test-111", "text": "They declined my card payment.", "label": "declined_card_payment"}
+{"id": "banking77-test-112", "text": "The right amount of cash was not sent to me.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-113", "text": "What do you need for my identity check?", "label": "verify_my_identity"}
+{"id": "banking77-test-114", "text": "I am not Happy with this product can i get a refund?", "label": "request_refund"}
+{"id": "banking77-test-115", "text": "My card doesn't accept any transaction at all. What's wrong??", "label": "card_not_working"}
+{"id": "banking77-test-116", "text": "I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-117", "text": "Does the card you sent have a way to track to it?", "label": "card_arrival"}
+{"id": "banking77-test-118", "text": "Why didn`t my topup go through?", "label": "top_up_failed"}
+{"id": "banking77-test-119", "text": "Why did I receive an error message saying that my transfer was not possible?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-120", "text": "What do I need to verify my identity", "label": "verify_my_identity"}
+{"id": "banking77-test-121", "text": "I would like to cancel a payment. I purchased something several days ago and i still have not received it.", "label": "request_refund"}
+{"id": "banking77-test-122", "text": "My credit card was declined.", "label": "declined_card_payment"}
+{"id": "banking77-test-123", "text": "How do I update the PIN on my account?", "label": "change_pin"}
+{"id": "banking77-test-124", "text": "Help me set up a new PIN?", "label": "change_pin"}
+{"id": "banking77-test-125", "text": "What do I do if the ATM didn't give me the correct amount I withdrew? I pulled out 30 pounds and the ATM gave me 10 pounds.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-126", "text": "My card has not arrived yet.", "label": "card_arrival"}
+{"id": "banking77-test-127", "text": "My payment has been declined, I thought this issue was fixed!", "label": "declined_card_payment"}
+{"id": "banking77-test-128", "text": "What is needed to prove my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-129", "text": "My card didn't work in one of the shops.", "label": "declined_card_payment"}
+{"id": "banking77-test-130", "text": "Is it normal to have to wait over a week for my new card?", "label": "card_arrival"}
+{"id": "banking77-test-131", "text": "I've tried numerous times to submit a transfer of funds. Why isn't it going through?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-132", "text": "I ordered a card a week ago, and it's still not here. What do I do?", "label": "card_arrival"}
+{"id": "banking77-test-133", "text": "I need to cancel a purchase I made.", "label": "request_refund"}
+{"id": "banking77-test-134", "text": "I have a card payment that was declined, but why?", "label": "declined_card_payment"}
+{"id": "banking77-test-135", "text": "I need to find out why my transfer didn't get there.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-136", "text": "i tried to make a transfer to a beneficiary and it didn't go through", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-137", "text": "I want to transfer money to a beneficiery. Why can't I?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-138", "text": "A transfer to an account was not allowed", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-139", "text": "How long until my friend receives my transaction?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-140", "text": "I made a money transaction but the recipient can't see it", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-141", "text": "My funding to my card didn't go through.", "label": "top_up_failed"}
+{"id": "banking77-test-142", "text": "What are the steps to verify my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-143", "text": "In what ATM can I change my pin?", "label": "change_pin"}
+{"id": "banking77-test-144", "text": "Can I receive a refund for my item?", "label": "request_refund"}
+{"id": "banking77-test-145", "text": "I would like to change my card PIN.", "label": "change_pin"}
+{"id": "banking77-test-146", "text": "I would like a refund for something I bought", "label": "request_refund"}
+{"id": "banking77-test-147", "text": "The card I've got seems to be broken.", "label": "card_not_working"}
+{"id": "banking77-test-148", "text": "How long does a card delivery take?", "label": "card_arrival"}
+{"id": "banking77-test-149", "text": "why isnt my account allowing transfers", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-150", "text": "Something went wrong with my withdrawal. The amount of money isn't right.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-151", "text": "Why did I get a message saying that my transfer is not possible?  I have done this before no problem.  Please fix.", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-152", "text": "I withdrew money but the full amount wasn't dispensed.", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-153", "text": "I'd like to make a new PIN selection.", "label": "change_pin"}
+{"id": "banking77-test-154", "text": "Why couldn't I do a transfer to a beneficiary?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-155", "text": "I think something went wrong with my card delivery as I haven't received it yet.", "label": "card_arrival"}
+{"id": "banking77-test-156", "text": "Please stop my purchase.", "label": "request_refund"}
+{"id": "banking77-test-157", "text": "Where is the transaction I made to a friend?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-158", "text": "Why would my topup not go through?", "label": "top_up_failed"}
+{"id": "banking77-test-159", "text": "Why has my card payment been declined?", "label": "declined_card_payment"}
+{"id": "banking77-test-160", "text": "Please tell me which cash machines will allow me to change my pin.", "label": "change_pin"}
+{"id": "banking77-test-161", "text": "Please explain why my card was declined?", "label": "declined_card_payment"}
+{"id": "banking77-test-162", "text": "How do you fix  my card payment?", "label": "declined_card_payment"}
+{"id": "banking77-test-163", "text": "What are the steps I need to take to verify my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-164", "text": "How can the recipient see my money transaction?", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-165", "text": "My top-up isn't working.", "label": "top_up_failed"}
+{"id": "banking77-test-166", "text": "My new card keeps getting declined. I was very excited to use it for the first time today. Why is this doing this?", "label": "declined_card_payment"}
+{"id": "banking77-test-167", "text": "I finally got my new card and was very excited to use it today. However, my payment kept declining. What is happening?", "label": "declined_card_payment"}
+{"id": "banking77-test-168", "text": "I didn't receive all the cash I asked for", "label": "wrong_amount_of_cash_received"}
+{"id": "banking77-test-169", "text": "How do I know when my card will arrive?", "label": "card_arrival"}
+{"id": "banking77-test-170", "text": "I tried to send someone money but they haven't received it.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-171", "text": "How do I unblock my card using the app?", "label": "card_not_working"}
+{"id": "banking77-test-172", "text": "Why was my Payment declined", "label": "declined_card_payment"}
+{"id": "banking77-test-173", "text": "I want this amount reversed out of my account.", "label": "request_refund"}
+{"id": "banking77-test-174", "text": "What do I need to do to verify my identity?", "label": "verify_my_identity"}
+{"id": "banking77-test-175", "text": "I need to change my PIN. Can I do that at a cash machine?", "label": "change_pin"}
+{"id": "banking77-test-176", "text": "Is there a location near me that i can change my PIN?", "label": "change_pin"}
+{"id": "banking77-test-177", "text": "I just finished sending money, but it's not logging on the recipient side.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-178", "text": "I need to verify my identity", "label": "verify_my_identity"}
+{"id": "banking77-test-179", "text": "My card hasn't arrived yet.", "label": "card_arrival"}
+{"id": "banking77-test-180", "text": "Can you tell me if my pop-up went through?", "label": "top_up_failed"}
+{"id": "banking77-test-181", "text": "Why do you keep declining my payment? I tried several times already with this card and it's just not working", "label": "declined_card_payment"}
+{"id": "banking77-test-182", "text": "My card was declined in a shop", "label": "declined_card_payment"}
+{"id": "banking77-test-183", "text": "I am unhappy with my purchase, how do I cancel the order?", "label": "request_refund"}
+{"id": "banking77-test-184", "text": "I have tried to use my card several times and it does not work.", "label": "card_not_working"}
+{"id": "banking77-test-185", "text": "The money would not transfer to a beneficiary.", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-186", "text": "please tell me why my top-up failed.", "label": "top_up_failed"}
+{"id": "banking77-test-187", "text": "My beneficiary has been denied, is this normal?", "label": "beneficiary_not_allowed"}
+{"id": "banking77-test-188", "text": "I made a transaction and it is taking a very long time to go through.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-189", "text": "I can't use my card.", "label": "card_not_working"}
+{"id": "banking77-test-190", "text": "I need to change my pin but I am on the road.", "label": "change_pin"}
+{"id": "banking77-test-191", "text": "I ordered something ages ago online but it's simply not arriving. I've got enough! Give me back my money, I'm not paying these people.", "label": "request_refund"}
+{"id": "banking77-test-192", "text": "What do I need to do to change my PIN?", "label": "change_pin"}
+{"id": "banking77-test-193", "text": "My card was not accepted.", "label": "declined_card_payment"}
+{"id": "banking77-test-194", "text": "I completed a money transaction but the recipient hasn't received it", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-195", "text": "What can I use to verify my identify?", "label": "verify_my_identity"}
+{"id": "banking77-test-196", "text": "I sent money.  They haven't received it.", "label": "transfer_not_received_by_recipient"}
+{"id": "banking77-test-197", "text": "What's the refund process?", "label": "request_refund"}
+{"id": "banking77-test-198", "text": "Status of the card I ordered.", "label": "card_arrival"}
+{"id": "banking77-test-199", "text": "Nothing goes through on my card.", "label": "card_not_working"}
+{"id": "banking77-test-200", "text": "Why can't I top up?", "label": "top_up_failed"}

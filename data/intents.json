@@ -1,0 +1,20 @@
+{
+  "dataset": "Banking77",
+  "questionVersion": "1",
+  "labels": {
+    "card_arrival": "The customer is waiting for a physical card to arrive.",
+    "card_not_working": "The card is not working, is rejected, or cannot be used.",
+    "declined_card_payment": "A card payment was declined.",
+    "request_refund": "The customer is asking for a refund.",
+    "transfer_not_received_by_recipient": "A transfer was sent but the recipient has not received it.",
+    "top_up_failed": "An attempt to top up the account failed.",
+    "wrong_amount_of_cash_received": "The customer received the wrong amount of cash.",
+    "beneficiary_not_allowed": "A transfer beneficiary is not allowed.",
+    "change_pin": "The customer wants to change their PIN.",
+    "verify_my_identity": "The customer needs to verify their identity."
+  },
+  "other": {
+    "key": "other",
+    "description": "None of the intents above; the message needs another route or a human."
+  }
+}

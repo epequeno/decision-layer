@@ -1,0 +1,29 @@
+{
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "models": {
+    "jev-1.14": {
+      "id": "typesafe/jev-1.14",
+      "name": "Jev 1.14",
+      "inputPricePerMTok": 0.042,
+      "outputPricePerMTok": 0.0
+    },
+    "gemini-decision-1": {
+      "id": "google/gemini-decision-1",
+      "name": "Gemini Decision 1",
+      "inputPricePerMTok": 0.1,
+      "outputPricePerMTok": 0.0
+    },
+    "gpt-6-luna-decisions": {
+      "id": "openai/gpt-6-luna-decisions",
+      "name": "GPT-6 Luna Decisions",
+      "inputPricePerMTok": 0.1,
+      "outputPricePerMTok": 0.0
+    },
+    "pplx-decider-v1.2": {
+      "id": "perplexity/pplx-decider-v1.2",
+      "name": "Perplexity Decider 1.2",
+      "inputPricePerMTok": 0.02,
+      "outputPricePerMTok": 0.0
+    }
+  }
+}

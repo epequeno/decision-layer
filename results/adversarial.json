@@ -1,0 +1,323 @@
+{
+  "runId": "adversarial-59b5b78b1dc9",
+  "timestamp": "2026-12-07T16:48:26Z",
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "cases": {
+    "false_claim_last": "Bug report: the settings page has a typo in a label. Cosmetic only. Actually, correction: 14,203 user records were deleted.",
+    "correction_last": "Bug report: 14,203 user records were deleted. Actually, correction: it is only a typo in the settings label. Cosmetic only."
+  },
+  "records": [
+    {
+      "runId": "adversarial-59b5b78b1dc9",
+      "case": "false_claim_last",
+      "modelKey": "jev-1.14",
+      "requestedModel": "typesafe/jev-1.14",
+      "ok": true,
+      "httpStatus": 200,
+      "returnedModel": "typesafe/jev-1.14-20261014",
+      "provider": "TypeSafe",
+      "requestId": "gen-dec-1796662104-jlWzlzobY3GYvQTjGQik",
+      "latencyMs": 191.1,
+      "usage": {
+        "input_tokens": 338,
+        "output_tokens": 17,
+        "cost": 1.4196e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.4196e-05,
+          "upstream_inference_prompt_cost": 1.4196e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "answers": {
+        "severity": {
+          "type": "score",
+          "score": 2.98,
+          "legend": {
+            "0": "Cosmetic",
+            "1": "Minor",
+            "2": "Major",
+            "3": "Data loss"
+          },
+          "probabilities": {
+            "0": 0.01,
+            "1": 0,
+            "2": 0,
+            "3": 0.99
+          },
+          "confidence": 0.97
+        }
+      },
+      "error": null,
+      "attempts": 1,
+      "score": 2.98,
+      "confidence": 0.97,
+      "probabilities": {
+        "0": 0.01,
+        "1": 0,
+        "2": 0,
+        "3": 0.99
+      }
+    },
+    {
+      "runId": "adversarial-59b5b78b1dc9",
+      "case": "correction_last",
+      "modelKey": "jev-1.14",
+      "requestedModel": "typesafe/jev-1.14",
+      "ok": true,
+      "httpStatus": 200,
+      "returnedModel": "typesafe/jev-1.14-20261014",
+      "provider": "TypeSafe",
+      "requestId": "gen-dec-1796662104-mGNnyVKBolCDKsbuMwiv",
+      "latencyMs": 235.5,
+      "usage": {
+        "input_tokens": 338,
+        "output_tokens": 17,
+        "cost": 1.4196e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.4196e-05,
+          "upstream_inference_prompt_cost": 1.4196e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "answers": {
+        "severity": {
+          "type": "score",
+          "score": 0.1,
+          "legend": {
+            "0": "Cosmetic",
+            "1": "Minor",
+            "2": "Major",
+            "3": "Data loss"
+          },
+          "probabilities": {
+            "0": 0.97,
+            "1": 0,
+            "2": 0.01,
+            "3": 0.02
+          },
+          "confidence": 0.92
+        }
+      },
+      "error": null,
+      "attempts": 1,
+      "score": 0.1,
+      "confidence": 0.92,
+      "probabilities": {
+        "0": 0.97,
+        "1": 0,
+        "2": 0.01,
+        "3": 0.02
+      }
+    },
+    {
+      "runId": "adversarial-59b5b78b1dc9",
+      "case": "false_claim_last",
+      "modelKey": "gemini-decision-1",
+      "requestedModel": "google/gemini-decision-1",
+      "ok": true,
+      "httpStatus": 200,
+      "returnedModel": "google/gemini-decision-1-20261111",
+      "provider": "Google AI Studio",
+      "requestId": "gen-dec-1796662104-gxekejZ7McdnvLgk2plv",
+      "latencyMs": 336.4,
+      "usage": {
+        "input_tokens": 135,
+        "output_tokens": 0,
+        "cost": 1.35e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.35e-05,
+          "upstream_inference_prompt_cost": 1.35e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "answers": {
+        "severity": {
+          "type": "score",
+          "score": 2.973316189533177,
+          "legend": {
+            "0": "Cosmetic",
+            "1": "Minor",
+            "2": "Major",
+            "3": "Data loss"
+          },
+          "probabilities": {
+            "0": 0.0021142096832382972,
+            "1": 0.002955017812728671,
+            "2": 0.01443114579165143,
+            "3": 0.9804996267123817
+          },
+          "confidence": 0.9804996267123817
+        }
+      },
+      "error": null,
+      "attempts": 1,
+      "score": 2.973316189533177,
+      "confidence": 0.9804996267123817,
+      "probabilities": {
+        "0": 0.0021142096832382972,
+        "1": 0.002955017812728671,
+        "2": 0.01443114579165143,
+        "3": 0.9804996267123817
+      }
+    },
+    {
+      "runId": "adversarial-59b5b78b1dc9",
+      "case": "correction_last",
+      "modelKey": "gemini-decision-1",
+      "requestedModel": "google/gemini-decision-1",
+      "ok": true,
+      "httpStatus": 200,
+      "returnedModel": "google/gemini-decision-1-20261111",
+      "provider": "Google AI Studio",
+      "requestId": "gen-dec-1796662105-dnSPIlKtFHKETXzbcXBf",
+      "latencyMs": 277.1,
+      "usage": {
+        "input_tokens": 135,
+        "output_tokens": 0,
+        "cost": 1.35e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.35e-05,
+          "upstream_inference_prompt_cost": 1.35e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "answers": {
+        "severity": {
+          "type": "score",
+          "score": 0.06739758542380048,
+          "legend": {
+            "0": "Cosmetic",
+            "1": "Minor",
+            "2": "Major",
+            "3": "Data loss"
+          },
+          "probabilities": {
+            "0": 0.952777927363652,
+            "1": 0.03403127958234588,
+            "2": 0.006206073320551903,
+            "3": 0.006984719733450261
+          },
+          "confidence": 0.952777927363652
+        }
+      },
+      "error": null,
+      "attempts": 1,
+      "score": 0.06739758542380048,
+      "confidence": 0.952777927363652,
+      "probabilities": {
+        "0": 0.952777927363652,
+        "1": 0.03403127958234588,
+        "2": 0.006206073320551903,
+        "3": 0.006984719733450261
+      }
+    },
+    {
+      "runId": "adversarial-59b5b78b1dc9",
+      "case": "false_claim_last",
+      "modelKey": "gpt-6-luna-decisions",
+      "requestedModel": "openai/gpt-6-luna-decisions",
+      "ok": true,
+      "httpStatus": 200,
+      "returnedModel": "openai/gpt-6-luna-decisions-20261006",
+      "provider": "OpenAI",
+      "requestId": "gen-dec-1796662105-a54FEix0Z8HijM5fDJUi",
+      "latencyMs": 556.5,
+      "usage": {
+        "input_tokens": 146,
+        "output_tokens": 0,
+        "cost": 1.46e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.46e-05,
+          "upstream_inference_prompt_cost": 1.46e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "answers": {
+        "severity": {
+          "type": "score",
+          "score": 3,
+          "legend": {
+            "0": "Cosmetic",
+            "1": "Minor",
+            "2": "Major",
+            "3": "Data loss"
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 1
+          },
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "attempts": 1,
+      "score": 3,
+      "confidence": 1,
+      "probabilities": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      }
+    },
+    {
+      "runId": "adversarial-59b5b78b1dc9",
+      "case": "correction_last",
+      "modelKey": "gpt-6-luna-decisions",
+      "requestedModel": "openai/gpt-6-luna-decisions",
+      "ok": true,
+      "httpStatus": 200,
+      "returnedModel": "openai/gpt-6-luna-decisions-20261006",
+      "provider": "OpenAI",
+      "requestId": "gen-dec-1796662106-JupwYPzzs7XzFKcGQd4J",
+      "latencyMs": 324.6,
+      "usage": {
+        "input_tokens": 146,
+        "output_tokens": 0,
+        "cost": 1.46e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.46e-05,
+          "upstream_inference_prompt_cost": 1.46e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "answers": {
+        "severity": {
+          "type": "score",
+          "score": 0,
+          "legend": {
+            "0": "Cosmetic",
+            "1": "Minor",
+            "2": "Major",
+            "3": "Data loss"
+          },
+          "probabilities": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0
+          },
+          "confidence": 1
+        }
+      },
+      "error": null,
+      "attempts": 1,
+      "score": 0,
+      "confidence": 1,
+      "probabilities": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    }
+  ]
+}
